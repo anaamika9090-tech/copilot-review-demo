@@ -1,1 +1,5 @@
 print("Testing PR review workflow")
+print("Start")
+print("Processing data")
+print("Saving file")
+print("Done")
